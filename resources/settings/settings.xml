@@ -1,0 +1,43 @@
+<settings>
+    <setting propertyKey="@Properties.SceneLayout" title="@Strings.SettingLayoutTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.LayoutFull</listEntry>
+            <listEntry value="1">@Strings.LayoutTopTime</listEntry>
+            <listEntry value="2">@Strings.LayoutMinimal</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.SceneTheme" title="@Strings.SettingThemeTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.ThemeAuto</listEntry>
+            <listEntry value="1">@Strings.ThemeDay</listEntry>
+            <listEntry value="2">@Strings.ThemeEvening</listEntry>
+            <listEntry value="3">@Strings.ThemeNight</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.TimeFormat" title="@Strings.SettingTimeFormatTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.TimeFormatSystem</listEntry>
+            <listEntry value="1">@Strings.TimeFormat12</listEntry>
+            <listEntry value="2">@Strings.TimeFormat24</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.Language" title="@Strings.SettingLanguageTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.LanguageAuto</listEntry>
+            <listEntry value="1">@Strings.LanguageEnglish</listEntry>
+            <listEntry value="2">@Strings.LanguageIndonesian</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.EnableAnimations" title="@Strings.SettingEnableAnimations">
+        <settingConfig type="boolean" />
+    </setting>
+    <setting propertyKey="@Properties.ShowSteps" title="@Strings.SettingShowSteps">
+        <settingConfig type="boolean" />
+    </setting>
+    <setting propertyKey="@Properties.ShowBattery" title="@Strings.SettingShowBattery">
+        <settingConfig type="boolean" />
+    </setting>
+    <setting propertyKey="@Properties.ShowHeartRate" title="@Strings.SettingShowHeartRate">
+        <settingConfig type="boolean" />
+    </setting>
+</settings>

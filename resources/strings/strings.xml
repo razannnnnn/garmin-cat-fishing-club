@@ -1,0 +1,24 @@
+<strings>
+    <string id="AppName">Cat Fishing Club</string>
+    <string id="SettingLayoutTitle">Scene Layout</string>
+    <string id="LayoutFull">Full Fishing Scene</string>
+    <string id="LayoutTopTime">Top Time (Default)</string>
+    <string id="LayoutMinimal">Minimal Scene</string>
+    <string id="SettingThemeTitle">Time of Day Theme</string>
+    <string id="ThemeAuto">Auto (Clock)</string>
+    <string id="ThemeDay">Daytime</string>
+    <string id="ThemeEvening">Evening</string>
+    <string id="ThemeNight">Night</string>
+    <string id="SettingTimeFormatTitle">Time Format</string>
+    <string id="TimeFormatSystem">System Default</string>
+    <string id="TimeFormat12">12-Hour</string>
+    <string id="TimeFormat24">24-Hour</string>
+    <string id="SettingLanguageTitle">Language</string>
+    <string id="LanguageAuto">Auto (System)</string>
+    <string id="LanguageEnglish">English</string>
+    <string id="LanguageIndonesian">Indonesia</string>
+    <string id="SettingEnableAnimations">5 FPS Animations</string>
+    <string id="SettingShowSteps">Show Step Count</string>
+    <string id="SettingShowBattery">Show Battery</string>
+    <string id="SettingShowHeartRate">Show Heart Rate</string>
+</strings>

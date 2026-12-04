@@ -1,0 +1,507 @@
+<drawables>
+    <bitmap id="LauncherIcon" filename="../../assets/icons/launcher_icon.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>234978</color>
+            <color>244D35</color>
+            <color>294B8B</color>
+            <color>3B74B5</color>
+            <color>467A49</color>
+            <color>568BD5</color>
+            <color>6CA4DF</color>
+            <color>A9562D</color>
+            <color>D9853B</color>
+            <color>E07A7A</color>
+            <color>F2AB5E</color>
+            <color>F2C94C</color>
+            <color>F6E5C8</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgDaySky" filename="../../assets/backgrounds/background_sky.png" dithering="none">
+        <palette disableTransparency="true">
+            <color>6BA3D6</color>
+            <color>A8D4F0</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgDayForest" filename="../../assets/backgrounds/background_forest.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>163225</color>
+            <color>244D35</color>
+            <color>467A49</color>
+            <color>4D2F22</color>
+            <color>805039</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgDayShore" filename="../../assets/backgrounds/background_shoreline.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>244D35</color>
+            <color>467A49</color>
+            <color>4D2F22</color>
+            <color>6E523C</color>
+            <color>79A85A</color>
+            <color>A8835C</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgDayLake" filename="../../assets/backgrounds/background_lake.png" dithering="none">
+        <palette disableTransparency="true">
+            <color>294B8B</color>
+            <color>3D6AB5</color>
+            <color>568BD5</color>
+            <color>74B0E3</color>
+            <color>8FC7F2</color>
+            <color>D8EEFF</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgDayRipples" filename="../../assets/backgrounds/foreground_water_ripples.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>294B8B</color>
+            <color>74B0E3</color>
+            <color>8FC7F2</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgEveSky" filename="../../assets/backgrounds/evening/background_sky.png" dithering="none">
+        <palette disableTransparency="true">
+            <color>6B4E7D</color>
+            <color>E89B6D</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgEveForest" filename="../../assets/backgrounds/evening/background_forest.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>1C2330</color>
+            <color>2E3D3B</color>
+            <color>4D2F22</color>
+            <color>54634A</color>
+            <color>805039</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgEveShore" filename="../../assets/backgrounds/evening/background_shoreline.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>2E3D3B</color>
+            <color>4D2F22</color>
+            <color>54634A</color>
+            <color>6E523C</color>
+            <color>8E8A58</color>
+            <color>B87B5A</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgEveLake" filename="../../assets/backgrounds/evening/background_lake.png" dithering="none">
+        <palette disableTransparency="true">
+            <color>2C3566</color>
+            <color>474F85</color>
+            <color>6B6AA3</color>
+            <color>B8848E</color>
+            <color>F0B67F</color>
+            <color>FFE3B8</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgEveRipples" filename="../../assets/backgrounds/evening/foreground_water_ripples.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>2C3566</color>
+            <color>B8848E</color>
+            <color>F0B67F</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgNightSky" filename="../../assets/backgrounds/night/background_sky.png" dithering="none">
+        <palette disableTransparency="true">
+            <color>101B33</color>
+            <color>1E3257</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgNightForest" filename="../../assets/backgrounds/night/background_forest.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>0B1A1B</color>
+            <color>132B29</color>
+            <color>23453E</color>
+            <color>4D2F22</color>
+            <color>805039</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgNightShore" filename="../../assets/backgrounds/night/background_shoreline.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>0B1220</color>
+            <color>132B29</color>
+            <color>23453E</color>
+            <color>3B3433</color>
+            <color>3E6B57</color>
+            <color>4D2F22</color>
+            <color>5E534D</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgNightLake" filename="../../assets/backgrounds/night/background_lake.png" dithering="none">
+        <palette disableTransparency="true">
+            <color>112040</color>
+            <color>1A315E</color>
+            <color>24437A</color>
+            <color>335B99</color>
+            <color>6A94C7</color>
+            <color>B7D2ED</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgNightRipples" filename="../../assets/backgrounds/night/foreground_water_ripples.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>0B1220</color>
+            <color>112040</color>
+            <color>335B99</color>
+            <color>6A94C7</color>
+        </palette>
+    </bitmap>
+    <bitmap id="EnvCloud" filename="../../assets/environment/cloud_pixel.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>8FC7F2</color>
+            <color>D8EEFF</color>
+        </palette>
+    </bitmap>
+    <bitmap id="EnvRock" filename="../../assets/environment/shore_rock.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>6E523C</color>
+            <color>A8835C</color>
+        </palette>
+    </bitmap>
+    <bitmap id="EnvLeaf" filename="../../assets/environment/floating_leaf.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>294B8B</color>
+            <color>467A49</color>
+            <color>79A85A</color>
+        </palette>
+    </bitmap>
+    <bitmap id="EnvRippleSmall" filename="../../assets/environment/water_ripple_small.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>8FC7F2</color>
+            <color>D8EEFF</color>
+        </palette>
+    </bitmap>
+    <bitmap id="ObjBoat" filename="../../assets/fishing_objects/fishing_boat.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>4D2F22</color>
+            <color>805039</color>
+            <color>8C4656</color>
+            <color>A86F4D</color>
+            <color>B8B09E</color>
+            <color>E8E1D1</color>
+            <color>F2C94C</color>
+        </palette>
+    </bitmap>
+    <bitmap id="ObjBox" filename="../../assets/fishing_objects/wooden_box.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>4D2F22</color>
+            <color>805039</color>
+            <color>A86F4D</color>
+            <color>F2C94C</color>
+        </palette>
+    </bitmap>
+    <bitmap id="ObjLine" filename="../../assets/fishing_objects/fishing_line.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>D8EEFF</color>
+        </palette>
+    </bitmap>
+    <bitmap id="ObjFish" filename="../../assets/fishing_objects/small_fish.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>74B0E3</color>
+            <color>8FC7F2</color>
+            <color>D8EEFF</color>
+            <color>F2C94C</color>
+        </palette>
+    </bitmap>
+    <bitmap id="ObjRod0" filename="../../assets/fishing_objects/fishing_rod_bend_00.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>4D2F22</color>
+            <color>805039</color>
+            <color>A86F4D</color>
+            <color>B8B09E</color>
+            <color>D8EEFF</color>
+            <color>E8E1D1</color>
+            <color>F2C94C</color>
+        </palette>
+    </bitmap>
+    <bitmap id="ObjRod1" filename="../../assets/fishing_objects/fishing_rod_bend_01.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>4D2F22</color>
+            <color>805039</color>
+            <color>A86F4D</color>
+            <color>B8B09E</color>
+            <color>D8EEFF</color>
+            <color>E8E1D1</color>
+            <color>F2C94C</color>
+        </palette>
+    </bitmap>
+    <bitmap id="ObjRod2" filename="../../assets/fishing_objects/fishing_rod_bend_02.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>4D2F22</color>
+            <color>805039</color>
+            <color>A86F4D</color>
+            <color>B8B09E</color>
+            <color>D8EEFF</color>
+            <color>E8E1D1</color>
+            <color>F2C94C</color>
+        </palette>
+    </bitmap>
+    <bitmap id="ObjFloat0" filename="../../assets/fishing_objects/fishing_float_bob_00.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>294B8B</color>
+            <color>8FC7F2</color>
+            <color>B8B09E</color>
+            <color>D94A4A</color>
+            <color>E8E1D1</color>
+        </palette>
+    </bitmap>
+    <bitmap id="ObjFloat1" filename="../../assets/fishing_objects/fishing_float_bob_01.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>294B8B</color>
+            <color>B8B09E</color>
+            <color>D8EEFF</color>
+            <color>D94A4A</color>
+            <color>E8E1D1</color>
+        </palette>
+    </bitmap>
+    <bitmap id="ObjFloat2" filename="../../assets/fishing_objects/fishing_float_bob_02.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>8FC7F2</color>
+            <color>D8EEFF</color>
+            <color>D94A4A</color>
+            <color>E8E1D1</color>
+        </palette>
+    </bitmap>
+    <bitmap id="ObjFloat3" filename="../../assets/fishing_objects/fishing_float_bob_03.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>294B8B</color>
+            <color>8FC7F2</color>
+            <color>B8B09E</color>
+            <color>D94A4A</color>
+            <color>E8E1D1</color>
+        </palette>
+    </bitmap>
+    <bitmap id="ObjSplash0" filename="../../assets/fishing_objects/water_splash_00.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>8FC7F2</color>
+            <color>D8EEFF</color>
+        </palette>
+    </bitmap>
+    <bitmap id="ObjSplash1" filename="../../assets/fishing_objects/water_splash_01.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>8FC7F2</color>
+            <color>D8EEFF</color>
+        </palette>
+    </bitmap>
+    <bitmap id="ObjSplash2" filename="../../assets/fishing_objects/water_splash_02.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>8FC7F2</color>
+        </palette>
+    </bitmap>
+    <bitmap id="CatFishing" filename="../../assets/characters/cat_fishing.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>234978</color>
+            <color>3B74B5</color>
+            <color>6CA4DF</color>
+            <color>A9562D</color>
+            <color>D9853B</color>
+            <color>E07A7A</color>
+            <color>F2AB5E</color>
+            <color>F2C94C</color>
+            <color>F6E5C8</color>
+        </palette>
+    </bitmap>
+    <bitmap id="CatSleeping" filename="../../assets/characters/cat_sleeping.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>234978</color>
+            <color>3B74B5</color>
+            <color>6CA4DF</color>
+            <color>A9562D</color>
+            <color>D9853B</color>
+            <color>E07A7A</color>
+            <color>F2AB5E</color>
+            <color>F2C94C</color>
+            <color>F5EBD3</color>
+            <color>F6E5C8</color>
+        </palette>
+    </bitmap>
+    <bitmap id="CatSurprised" filename="../../assets/characters/cat_surprised.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>234978</color>
+            <color>3B74B5</color>
+            <color>6CA4DF</color>
+            <color>A9562D</color>
+            <color>D9853B</color>
+            <color>E07A7A</color>
+            <color>F2AB5E</color>
+            <color>F2C94C</color>
+            <color>F5EBD3</color>
+            <color>F6E5C8</color>
+        </palette>
+    </bitmap>
+    <bitmap id="CatBlink1" filename="../../assets/characters/cat_blink_01.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>234978</color>
+            <color>3B74B5</color>
+            <color>6CA4DF</color>
+            <color>A9562D</color>
+            <color>D9853B</color>
+            <color>E07A7A</color>
+            <color>F2AB5E</color>
+            <color>F2C94C</color>
+            <color>F6E5C8</color>
+        </palette>
+    </bitmap>
+    <bitmap id="CatBlink2" filename="../../assets/characters/cat_blink_02.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>234978</color>
+            <color>3B74B5</color>
+            <color>6CA4DF</color>
+            <color>A9562D</color>
+            <color>D9853B</color>
+            <color>E07A7A</color>
+            <color>F2AB5E</color>
+            <color>F2C94C</color>
+            <color>F6E5C8</color>
+        </palette>
+    </bitmap>
+    <bitmap id="CatTail1" filename="../../assets/characters/cat_tail_01.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>234978</color>
+            <color>3B74B5</color>
+            <color>6CA4DF</color>
+            <color>A9562D</color>
+            <color>D9853B</color>
+            <color>E07A7A</color>
+            <color>F2AB5E</color>
+            <color>F2C94C</color>
+            <color>F6E5C8</color>
+        </palette>
+    </bitmap>
+    <bitmap id="CatTail2" filename="../../assets/characters/cat_tail_02.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>234978</color>
+            <color>3B74B5</color>
+            <color>6CA4DF</color>
+            <color>A9562D</color>
+            <color>D9853B</color>
+            <color>E07A7A</color>
+            <color>F2AB5E</color>
+            <color>F2C94C</color>
+            <color>F6E5C8</color>
+        </palette>
+    </bitmap>
+    <bitmap id="CatHappy1" filename="../../assets/characters/cat_happy_01.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>234978</color>
+            <color>3B74B5</color>
+            <color>6CA4DF</color>
+            <color>A9562D</color>
+            <color>D9853B</color>
+            <color>E07A7A</color>
+            <color>F2AB5E</color>
+            <color>F2C94C</color>
+            <color>F5EBD3</color>
+            <color>F6E5C8</color>
+        </palette>
+    </bitmap>
+    <bitmap id="CatHappy2" filename="../../assets/characters/cat_happy_02.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>234978</color>
+            <color>3B74B5</color>
+            <color>6CA4DF</color>
+            <color>A9562D</color>
+            <color>D9853B</color>
+            <color>E07A7A</color>
+            <color>F2AB5E</color>
+            <color>F2C94C</color>
+            <color>F5EBD3</color>
+            <color>F6E5C8</color>
+        </palette>
+    </bitmap>
+    <bitmap id="CatHappy3" filename="../../assets/characters/cat_happy_03.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>234978</color>
+            <color>3B74B5</color>
+            <color>6CA4DF</color>
+            <color>A9562D</color>
+            <color>D9853B</color>
+            <color>E07A7A</color>
+            <color>F2AB5E</color>
+            <color>F2C94C</color>
+            <color>F5EBD3</color>
+            <color>F6E5C8</color>
+        </palette>
+    </bitmap>
+    <bitmap id="IconSteps" filename="../../assets/icons/icon_steps.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>D9853B</color>
+            <color>E8E1D1</color>
+            <color>F2AB5E</color>
+            <color>F5EBD3</color>
+        </palette>
+    </bitmap>
+    <bitmap id="IconBattery" filename="../../assets/icons/icon_battery.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>79A85A</color>
+            <color>F5EBD3</color>
+        </palette>
+    </bitmap>
+    <bitmap id="IconHeartRate" filename="../../assets/icons/icon_heart_rate.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>D94A4A</color>
+            <color>F5EBD3</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BarTrack" filename="../../assets/progress_bars/step_goal_track.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>1B3054</color>
+            <color>294B8B</color>
+            <color>3D6AB5</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BarFill" filename="../../assets/progress_bars/step_goal_fill.png" dithering="none">
+        <palette disableTransparency="true">
+            <color>467A49</color>
+            <color>79A85A</color>
+            <color>F5EBD3</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BarComplete" filename="../../assets/progress_bars/step_goal_complete.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>1B3054</color>
+            <color>294B8B</color>
+            <color>3D6AB5</color>
+            <color>D9853B</color>
+            <color>F2C94C</color>
+            <color>F5EBD3</color>
+        </palette>
+    </bitmap>
+    <bitmap id="GoalStar" filename="../../assets/progress_bars/goal_star.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>F2C94C</color>
+            <color>F5EBD3</color>
+        </palette>
+    </bitmap>
+</drawables>

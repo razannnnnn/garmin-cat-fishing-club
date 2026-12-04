@@ -1,0 +1,4 @@
+<fonts>
+    <font id="FontClock" filename="cat_fishing_display.fnt" filter="0123456789: " />
+    <font id="FontSmall" filename="cat_fishing_small.fnt" />
+</fonts>

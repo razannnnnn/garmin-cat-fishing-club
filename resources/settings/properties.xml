@@ -1,0 +1,10 @@
+<properties>
+    <property id="SceneLayout" type="number">1</property>
+    <property id="SceneTheme" type="number">0</property>
+    <property id="TimeFormat" type="number">0</property>
+    <property id="Language" type="number">0</property>
+    <property id="EnableAnimations" type="boolean">true</property>
+    <property id="ShowSteps" type="boolean">true</property>
+    <property id="ShowBattery" type="boolean">true</property>
+    <property id="ShowHeartRate" type="boolean">true</property>
+</properties>

@@ -1,0 +1,24 @@
+<strings>
+    <string id="AppName">Cat Fishing Club</string>
+    <string id="SettingLayoutTitle">Tata Letak</string>
+    <string id="LayoutFull">Adegan Penuh</string>
+    <string id="LayoutTopTime">Jam di Atas (Utama)</string>
+    <string id="LayoutMinimal">Minimalis</string>
+    <string id="SettingThemeTitle">Tema Waktu</string>
+    <string id="ThemeAuto">Otomatis (Jam)</string>
+    <string id="ThemeDay">Siang</string>
+    <string id="ThemeEvening">Sore</string>
+    <string id="ThemeNight">Malam</string>
+    <string id="SettingTimeFormatTitle">Format Jam</string>
+    <string id="TimeFormatSystem">Ikuti Sistem</string>
+    <string id="TimeFormat12">12 Jam</string>
+    <string id="TimeFormat24">24 Jam</string>
+    <string id="SettingLanguageTitle">Bahasa</string>
+    <string id="LanguageAuto">Otomatis (Sistem)</string>
+    <string id="LanguageEnglish">English</string>
+    <string id="LanguageIndonesian">Indonesia</string>
+    <string id="SettingEnableAnimations">Animasi 5 FPS</string>
+    <string id="SettingShowSteps">Tampilkan Langkah</string>
+    <string id="SettingShowBattery">Tampilkan Baterai</string>
+    <string id="SettingShowHeartRate">Tampilkan Detak Jantung</string>
+</strings>
