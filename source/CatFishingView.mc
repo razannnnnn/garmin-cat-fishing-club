@@ -184,6 +184,10 @@ class CatFishingView extends WatchUi.WatchFace {
         var res = _res as SceneResources;
         var snap = DataSnapshot.collect();
         var shift = DataSnapshot.computeAodShift(snap.minute);
+        var w = dc.getWidth();
+        var h = dc.getHeight();
+        var cx = w / 2;
+        var dy = (h - 390) / 2;
         var sx = shift[0];
         var sy = shift[1];
 
@@ -191,14 +195,14 @@ class CatFishingView extends WatchUi.WatchFace {
         dc.clear();
 
         dc.setColor(0x566B85, Graphics.COLOR_TRANSPARENT);
-        dc.drawText(195 + sx, 108 + sy, res.fontSmall, snap.dateText, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx + sx, 108 + dy + sy, res.fontSmall, snap.dateText, Graphics.TEXT_JUSTIFY_CENTER);
 
         dc.setColor(0x8DA5C4, Graphics.COLOR_TRANSPARENT);
-        dc.drawText(195 + sx, 142 + sy, res.fontClock, snap.timeText, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(cx + sx, 142 + dy + sy, res.fontClock, snap.timeText, Graphics.TEXT_JUSTIFY_CENTER);
 
-        // Minimal dim bobber accent (< 4% total lit pixels, safe for FR165 AMOLED burn-in)
-        var bx = 186 + sx;
-        var by = 228 + sy;
+        // Minimal dim bobber accent (< 6% total lit pixels, safe for AMOLED burn-in)
+        var bx = cx - 9 + sx;
+        var by = (h >= 440 ? 242 : 228) + dy + sy;
         dc.setColor(0x8F3D3D, Graphics.COLOR_TRANSPARENT);
         dc.fillRectangle(bx + 6, by, 6, 9);
         dc.setColor(0x7E8B99, Graphics.COLOR_TRANSPARENT);
@@ -221,43 +225,49 @@ class CatFishingView extends WatchUi.WatchFace {
         dc.setColor(deepLake, deepLake);
         dc.clear();
 
-        var boatX = 66;
-        var boatY = 186;
+        var w = dc.getWidth();
+        var h = dc.getHeight();
+        var dx = (w - 390) / 2;
+        var dy = (h - 390) / 2;
+        var bgX = (w == 416) ? -2 : ((w == 454) ? -1 : 0);
+
+        var boatX = 66 + dx;
+        var boatY = 186 + dy;
 
         if (snap.layoutId == DataSnapshot.LAYOUT_FULL) {
-            if (res.bgSky != null) { dc.drawBitmap(0, 0, res.bgSky as BitmapType); }
-            dc.drawBitmap(54, 24, res.envCloud);
-            dc.drawBitmap(264, 36, res.envCloud);
-            if (res.bgForest != null) { dc.drawBitmap(0, 66, res.bgForest as BitmapType); }
-            if (res.bgShore != null) { dc.drawBitmap(0, 144, res.bgShore as BitmapType); }
-            if (res.bgLake != null) { dc.drawBitmap(0, 192, res.bgLake as BitmapType); }
-            dc.drawBitmap(312, 168, res.envRock);
-            dc.drawBitmap(36, 246, res.envLeaf);
-            boatX = 60;
-            boatY = 216;
+            if (res.bgSky != null) { dc.drawBitmap(bgX, 0, res.bgSky as BitmapType); }
+            dc.drawBitmap(54 + dx, 24 + dy / 2, res.envCloud);
+            dc.drawBitmap(264 + dx, 36 + dy / 2, res.envCloud);
+            if (res.bgForest != null) { dc.drawBitmap(bgX, 66 + dy, res.bgForest as BitmapType); }
+            if (res.bgShore != null) { dc.drawBitmap(bgX, 144 + dy, res.bgShore as BitmapType); }
+            if (res.bgLake != null) { dc.drawBitmap(bgX, 192 + dy, res.bgLake as BitmapType); }
+            dc.drawBitmap(312 + dx, 168 + dy, res.envRock);
+            dc.drawBitmap(36 + dx, 246 + dy, res.envLeaf);
+            boatX = 60 + dx;
+            boatY = 216 + dy;
         } else if (snap.layoutId == DataSnapshot.LAYOUT_MINIMAL) {
             dc.setColor(minSky, minSky);
-            dc.fillRectangle(0, 0, 390, 168);
-            if (res.bgSky != null) { dc.drawBitmap(0, 66, res.bgSky as BitmapType); }
-            dc.drawBitmap(42, 48, res.envCloud);
-            dc.drawBitmap(282, 72, res.envCloud);
-            if (res.bgShore != null) { dc.drawBitmap(0, 138, res.bgShore as BitmapType); }
-            if (res.bgLake != null) { dc.drawBitmap(0, 186, res.bgLake as BitmapType); }
-            boatX = 72;
-            boatY = 210;
+            dc.fillRectangle(0, 0, w, 168 + dy);
+            if (res.bgSky != null) { dc.drawBitmap(bgX, 66 + dy, res.bgSky as BitmapType); }
+            dc.drawBitmap(42 + dx, 48 + dy / 2, res.envCloud);
+            dc.drawBitmap(282 + dx, 72 + dy / 2, res.envCloud);
+            if (res.bgShore != null) { dc.drawBitmap(bgX, 138 + dy, res.bgShore as BitmapType); }
+            if (res.bgLake != null) { dc.drawBitmap(bgX, 186 + dy, res.bgLake as BitmapType); }
+            boatX = 72 + dx;
+            boatY = 210 + dy;
         } else {
-            // Layout B: Scene with Top Time (Default)
-            if (res.bgSky != null) { dc.drawBitmap(0, 0, res.bgSky as BitmapType); }
-            dc.drawBitmap(48, 12, res.envCloud);
-            dc.drawBitmap(276, 18, res.envCloud);
-            if (res.bgForest != null) { dc.drawBitmap(0, 36, res.bgForest as BitmapType); }
-            if (res.bgShore != null) { dc.drawBitmap(0, 114, res.bgShore as BitmapType); }
-            if (res.bgLake != null) { dc.drawBitmap(0, 162, res.bgLake as BitmapType); }
-            dc.drawBitmap(42, 216, res.envLeaf);
-            dc.drawBitmap(312, 198, res.envRippleSmall);
-            dc.drawBitmap(306, 138, res.envRock);
-            boatX = 66;
-            boatY = 186;
+            // Layout B: Scene with Top Time (Default) — edge-to-edge on 390, 416, and 454 px
+            if (res.bgSky != null) { dc.drawBitmap(bgX, 0, res.bgSky as BitmapType); }
+            dc.drawBitmap(48 + dx, 12 + dy / 2, res.envCloud);
+            dc.drawBitmap(276 + dx, 18 + dy / 2, res.envCloud);
+            if (res.bgForest != null) { dc.drawBitmap(bgX, 36 + dy, res.bgForest as BitmapType); }
+            if (res.bgShore != null) { dc.drawBitmap(bgX, 114 + dy, res.bgShore as BitmapType); }
+            if (res.bgLake != null) { dc.drawBitmap(bgX, 162 + dy, res.bgLake as BitmapType); }
+            dc.drawBitmap(42 + dx, 216 + dy, res.envLeaf);
+            dc.drawBitmap(312 + dx, 198 + dy, res.envRippleSmall);
+            dc.drawBitmap(306 + dx, 138 + dy, res.envRock);
+            boatX = 66 + dx;
+            boatY = 186 + dy;
         }
 
         // Resolve animation frame indices (defaults to calm static pose)
@@ -316,37 +326,49 @@ class CatFishingView extends WatchUi.WatchFace {
             secCol = COL_TEXT_NIGHT_SEC;
         }
 
+        var w = dc.getWidth();
+        var h = dc.getHeight();
+        var cx = w / 2;
+        var dy = (h - 390) / 2;
+        var isLarge = (h >= 440); // 454x454 uses 5x (50x75) clock font
+
         if (snap.layoutId == DataSnapshot.LAYOUT_FULL) {
-            _drawShadowText(dc, 195, 46, res.fontClock, snap.timeText, COL_TEXT_PRIMARY, Graphics.TEXT_JUSTIFY_CENTER);
-            _drawShadowText(dc, 195, 112, res.fontSmall, snap.dateText, secCol, Graphics.TEXT_JUSTIFY_CENTER);
-            _drawBottomMetrics(dc, res, snap, 318, 78, 224, secCol);
+            var cyTop = isLarge ? 50 : (46 + dy / 2);
+            var dateY = isLarge ? 132 : (112 + dy / 2);
+            _drawShadowText(dc, cx, cyTop, res.fontClock, snap.timeText, COL_TEXT_PRIMARY, Graphics.TEXT_JUSTIFY_CENTER);
+            _drawShadowText(dc, cx, dateY, res.fontSmall, snap.dateText, secCol, Graphics.TEXT_JUSTIFY_CENTER);
+            _drawBottomMetrics(dc, res, snap, cx, 318 + dy, cx - 117, cx + 29, secCol);
         } else if (snap.layoutId == DataSnapshot.LAYOUT_MINIMAL) {
-            _drawShadowText(dc, 195, 42, res.fontSmall, snap.dateText, COL_TEXT_PRIMARY, Graphics.TEXT_JUSTIFY_CENTER);
-            _drawShadowText(dc, 195, 68, res.fontClock, snap.timeText, COL_TEXT_PRIMARY, Graphics.TEXT_JUSTIFY_CENTER);
-            _drawBottomMetrics(dc, res, snap, 312, 80, 224, secCol);
+            var dateY = isLarge ? 44 : (42 + dy / 2);
+            var clockY = isLarge ? 70 : (68 + dy / 2);
+            _drawShadowText(dc, cx, dateY, res.fontSmall, snap.dateText, COL_TEXT_PRIMARY, Graphics.TEXT_JUSTIFY_CENTER);
+            _drawShadowText(dc, cx, clockY, res.fontClock, snap.timeText, COL_TEXT_PRIMARY, Graphics.TEXT_JUSTIFY_CENTER);
+            _drawBottomMetrics(dc, res, snap, cx, 312 + dy, cx - 115, cx + 29, secCol);
         } else {
-            // Layout B: Scene with Top Time (Default) — 60px clock clear above rod tip & safely inside circle
-            _drawShadowText(dc, 195, 34, res.fontSmall, snap.dateText, COL_TEXT_PRIMARY, Graphics.TEXT_JUSTIFY_CENTER);
-            _drawShadowText(dc, 195, 60, res.fontClock, snap.timeText, COL_TEXT_PRIMARY, Graphics.TEXT_JUSTIFY_CENTER);
+            // Layout B: Scene with Top Time (Default) — adaptive for 390, 416, and 454 px
+            var dateY = isLarge ? 40 : (34 + dy / 2);
+            var clockY = isLarge ? 68 : (60 + dy / 2);
+            _drawShadowText(dc, cx, dateY, res.fontSmall, snap.dateText, COL_TEXT_PRIMARY, Graphics.TEXT_JUSTIFY_CENTER);
+            _drawShadowText(dc, cx, clockY, res.fontClock, snap.timeText, COL_TEXT_PRIMARY, Graphics.TEXT_JUSTIFY_CENTER);
 
             if (snap.showSteps) {
-                _drawProgressBar(dc, res, 117, 276, snap.goalRatio);
+                _drawProgressBar(dc, res, cx - 78, 276 + dy, snap.goalRatio);
             }
-            _drawBottomMetrics(dc, res, snap, 304, 74, 224, secCol);
+            _drawBottomMetrics(dc, res, snap, cx, 304 + dy, cx - 121, cx + 29, secCol);
 
             if (snap.showHeartRate && snap.hrText != null) {
                 var hrStr = snap.hrText as String;
                 var tw = dc.getTextWidthInPixels(hrStr, res.fontSmall);
                 var totalW = 24 + 9 + tw; // 9 px icon-to-value gap (PRD §5.5)
-                var hx = (390 - totalW) / 2;
-                dc.drawBitmap(hx, 331, res.iconHeartRate);
-                _drawShadowText(dc, hx + 24 + 9, 333, res.fontSmall, hrStr, secCol, Graphics.TEXT_JUSTIFY_LEFT);
+                var hx = cx - totalW / 2;
+                dc.drawBitmap(hx, 331 + dy, res.iconHeartRate);
+                _drawShadowText(dc, hx + 24 + 9, 333 + dy, res.fontSmall, hrStr, secCol, Graphics.TEXT_JUSTIFY_LEFT);
             }
         }
     }
 
     private function _drawBottomMetrics(dc as Dc, res as SceneResources, snap as DataSnapshot.State,
-                                        y as Number, stepsX as Number, batX as Number, secCol as Number) as Void {
+                                        cx as Number, y as Number, stepsX as Number, batX as Number, secCol as Number) as Void {
         // Enforced PRD §5.5 spacing: 6 px after 27px running shoe, 9 px after 24px battery icon.
         if (snap.showSteps && snap.showBattery) {
             dc.drawBitmap(stepsX, y, res.iconSteps);
@@ -355,12 +377,12 @@ class CatFishingView extends WatchUi.WatchFace {
             _drawShadowText(dc, batX + 24 + 9, y + 2, res.fontSmall, snap.batteryText, secCol, Graphics.TEXT_JUSTIFY_LEFT);
         } else if (snap.showSteps) {
             var sw = dc.getTextWidthInPixels(snap.stepsText, res.fontSmall);
-            var sx = (390 - (27 + 6 + sw)) / 2;
+            var sx = cx - (27 + 6 + sw) / 2;
             dc.drawBitmap(sx, y, res.iconSteps);
             _drawShadowText(dc, sx + 27 + 6, y + 2, res.fontSmall, snap.stepsText, COL_TEXT_PRIMARY, Graphics.TEXT_JUSTIFY_LEFT);
         } else if (snap.showBattery) {
             var bw = dc.getTextWidthInPixels(snap.batteryText, res.fontSmall);
-            var bx = (390 - (24 + 9 + bw)) / 2;
+            var bx = cx - (24 + 9 + bw) / 2;
             dc.drawBitmap(bx, y, res.iconBattery);
             _drawShadowText(dc, bx + 24 + 9, y + 2, res.fontSmall, snap.batteryText, secCol, Graphics.TEXT_JUSTIFY_LEFT);
         }

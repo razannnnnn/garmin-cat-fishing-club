@@ -14,18 +14,14 @@ Garmin-Cat-Fishing-Club/
 │   └── SceneResources.mc         # Lazy-loading cache font & bitmap 4-bit per tema aktif
 ├── tests/
 │   └── WatchFaceTests.mc         # Unit tests (:test) untuk seluruh logika non-trivial DataSnapshot
-├── resources/                    # Resource runtime Connect IQ (dikompilasi monkeyc)
-│   ├── drawables/
-│   │   └── drawables.xml         # Deklarasi bitmap dengan palette terindeks (dithering="none")
-│   ├── fonts/
-│   │   ├── fonts.xml             # Deklarasi FontClock & FontSmall
-│   │   ├── cat_fishing_display.fnt / .png
-│   │   └── cat_fishing_small.fnt / .png
-│   ├── settings/
-│   │   ├── properties.xml        # Default properties (layout, theme, visibility toggles)
-│   │   └── settings.xml          # UI Settings Garmin Connect Mobile / Express
-│   └── strings/
-│       └── strings.xml           # Label aplikasi & opsi settings
+├── resources/                    # Resource dasar (round-390x390, EN, fonts, settings)
+│   ├── drawables/drawables.xml   # 51 bitmap 4-bit indexed (dithering="none")
+│   ├── fonts/                    # FontClock 40x60 (4x) & FontSmall 15x21 (3x)
+│   ├── settings/                 # properties.xml & settings.xml
+│   └── strings/strings.xml       # English strings
+├── resources-ind/                # Lokalisasi native Connect IQ Bahasa Indonesia
+├── resources-round-416x416/      # Override background panoramik 420px (FR265, Epix 2, Fenix 8 43mm, Venu 2)
+├── resources-round-454x454/      # Override background panoramik 456px + FontClock 50x75 (5x) (FR965/970, Fenix 8 47mm, Venu 3)
 ├── assets/                       # Library aset pixel-art modular (3x FR165 + _src_1x)
 │   ├── backgrounds/              # Daytime + evening/ + night/
 │   ├── characters/               # 6 pose + frame animasi 5 FPS

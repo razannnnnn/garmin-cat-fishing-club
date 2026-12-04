@@ -2,8 +2,8 @@ import Toybox.Graphics;
 import Toybox.Lang;
 import Toybox.WatchUi;
 
-// Lean resource cache for FR165 (128 KB RAM): keeps only the active theme's backgrounds loaded.
-// shortcut: bitmaps are fixed to FR165 390x390 (3x scale); add resource-qualifier folders when supporting other sizes.
+// Lean resource cache (128 KB RAM): keeps only the active theme's backgrounds loaded,
+// with automatic Connect IQ family qualifiers for round-390x390, round-416x416, and round-454x454.
 class SceneResources {
     var fontClock as FontResource;
     var fontSmall as FontResource;

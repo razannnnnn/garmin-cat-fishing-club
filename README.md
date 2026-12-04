@@ -1,10 +1,17 @@
-# Cat Fishing Club — Garmin Forerunner 165 Watch Face
+# Cat Fishing Club — Garmin AMOLED Pixel-Art Watch Face
 
-Cozy 16-bit pixel-art watch face untuk **Garmin Forerunner 165 (`fr165` & `fr165m`, 390×390 circular AMOLED)** yang menampilkan kucing tabby oranye bertopi pancing biru memancing dari perahu kayu di danau biru — lengkap dengan animasi burst 5 FPS, mode AMOLED AOD hemat baterai, menu pengaturan langsung di jam (`Menu2`), dan dukungan bahasa **Indonesia & English**.
+Cozy 16-bit pixel-art watch face untuk **28 perangkat jam Garmin AMOLED (`390×390`, `416×416`, `454×454`)** — menampilkan kucing tabby oranye bertopi pancing biru memancing dari perahu kayu di danau biru, lengkap dengan animasi burst 5 FPS, mode AMOLED AOD hemat baterai, menu pengaturan langsung di jam (`Menu2`), dan dukungan bahasa **Indonesia & English**.
+
+![All 28 Garmin AMOLED Watch Families](design/previews/multidevice_comparison.png)
 
 ![Daytime, Evening & Night Themes](design/previews/themes_comparison.png)
 
 ![FR165 Layout Variants & AMOLED AOD](design/previews/layouts_comparison.png)
+
+## Perangkat yang Didukung (28 Model / 38 SKU)
+- **`round-390x390` (14 model):** Approach S50, Approach S70 42mm, epix Pro Gen 2 42mm, Forerunner 165 / 165 Music, Forerunner 170 / 170 Music, Forerunner 570 42mm, MARQ Gen 2 / Aviator, Venu 3S, Venu 4 41mm, vívoactive 5, vívoactive 6
+- **`round-416x416` (6 model):** epix Gen 2, epix Pro Gen 2 47mm, fēnix 8 43mm, Forerunner 265, Venu 2, Venu 2 Plus
+- **`round-454x454` (8 model):** Approach S70 47mm, epix Pro Gen 2 51mm, fēnix 8 47mm/51mm, Forerunner 570 47mm, Forerunner 965, Forerunner 970, Venu 3, Venu 4 45mm
 
 ## Dokumentasi Utama
 - [PRD.md](PRD.md) — Product Requirements Document

@@ -1,0 +1,110 @@
+<drawables>
+    <bitmap id="BgDaySky" filename="bg/day_sky.png" dithering="none">
+        <palette disableTransparency="true">
+            <color>6BA3D6</color>
+            <color>A8D4F0</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgDayForest" filename="bg/day_forest.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>163225</color>
+            <color>244D35</color>
+            <color>467A49</color>
+            <color>4D2F22</color>
+            <color>805039</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgDayShore" filename="bg/day_shore.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>244D35</color>
+            <color>467A49</color>
+            <color>4D2F22</color>
+            <color>6E523C</color>
+            <color>79A85A</color>
+            <color>A8835C</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgDayLake" filename="bg/day_lake.png" dithering="none">
+        <palette disableTransparency="true">
+            <color>294B8B</color>
+            <color>3D6AB5</color>
+            <color>568BD5</color>
+            <color>74B0E3</color>
+            <color>8FC7F2</color>
+            <color>D8EEFF</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgEveSky" filename="bg/eve_sky.png" dithering="none">
+        <palette disableTransparency="true">
+            <color>6B4E7D</color>
+            <color>E89B6D</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgEveForest" filename="bg/eve_forest.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>1C2330</color>
+            <color>2E3D3B</color>
+            <color>4D2F22</color>
+            <color>54634A</color>
+            <color>805039</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgEveShore" filename="bg/eve_shore.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>152238</color>
+            <color>2E3D3B</color>
+            <color>4D2F22</color>
+            <color>54634A</color>
+            <color>6E523C</color>
+            <color>8E8A58</color>
+            <color>B87B5A</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgEveLake" filename="bg/eve_lake.png" dithering="none">
+        <palette disableTransparency="true">
+            <color>2C3566</color>
+            <color>474F85</color>
+            <color>6B6AA3</color>
+            <color>B8848E</color>
+            <color>F0B67F</color>
+            <color>FFE3B8</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgNightSky" filename="bg/night_sky.png" dithering="none">
+        <palette disableTransparency="true">
+            <color>101B33</color>
+            <color>1E3257</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgNightForest" filename="bg/night_forest.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>0B1A1B</color>
+            <color>132B29</color>
+            <color>23453E</color>
+            <color>4D2F22</color>
+            <color>805039</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgNightShore" filename="bg/night_shore.png" dithering="none">
+        <palette disableTransparency="false">
+            <color>0B1220</color>
+            <color>132B29</color>
+            <color>23453E</color>
+            <color>3B3433</color>
+            <color>3E6B57</color>
+            <color>4D2F22</color>
+            <color>5E534D</color>
+        </palette>
+    </bitmap>
+    <bitmap id="BgNightLake" filename="bg/night_lake.png" dithering="none">
+        <palette disableTransparency="true">
+            <color>112040</color>
+            <color>1A315E</color>
+            <color>24437A</color>
+            <color>335B99</color>
+            <color>6A94C7</color>
+            <color>B7D2ED</color>
+        </palette>
+    </bitmap>
+</drawables>
